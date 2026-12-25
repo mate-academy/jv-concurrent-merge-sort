@@ -45,10 +45,10 @@ public class MergeSortAction extends RecursiveAction {
                 temp[a++] = array[r++];
             }
         }
-        while (l < middle && a < end) {
+        while (l < middle) {
             temp[a++] = array[l++];
         }
-        while (r < end && a < end) {
+        while (r < end) {
             temp[a++] = array[r++];
         }
 
